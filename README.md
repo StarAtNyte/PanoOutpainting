@@ -32,7 +32,7 @@ This project contains an AI-powered tool specifically designed for converting cy
 1. Clone this repository:
    ```bash
    git clone <repository-url>
-   cd hugin
+   cd PanoOutpainting
    ```
 
 2. Install Modal CLI:
