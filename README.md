@@ -103,7 +103,7 @@ Both services provide the following endpoints:
 
 - **FLUX.1-Fill-dev**: Primary model for panorama outpainting (`black-forest-labs/FLUX.1-Fill-dev`)
 - **SDXL Inpainting**: Fallback model for panorama outpainting (`stabilityai/stable-diffusion-xl-base-1.0`)
-- **SDXL Refiner**: Primary model for seamless texture creation (`stabilityai/stable-diffusion-xl-refiner-1.0`)
+- **SDXL Refiner**: Primary model for seamless image creation (`stabilityai/stable-diffusion-xl-refiner-1.0`)
 
 ## Configuration
 
