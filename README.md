@@ -1,4 +1,4 @@
-# AI-Powered Panorama Outpainting Tool
+# Panorama Outpainting
 
 This project contains an AI-powered tool specifically designed for converting cylindrical panoramas to VR-ready equirectangular format. Built with Python, FastAPI, and Modal Labs, this tool leverages state-of-the-art inpainting models to intelligently fill in missing areas of panoramic images, creating seamless 360-degree content suitable for VR applications.
 
